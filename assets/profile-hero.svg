@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Manoj Mittal — Developer Portfolio</title>
+<desc id="desc">Dark editorial developer banner with abstract grid, violet and cyan accents, and the words build with intent.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080B14"/><stop offset="1" stop-color="#11182A"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9B7BFF"/><stop offset="1" stop-color="#52D6D0"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#A9B7D0" stroke-opacity=".08" stroke-width="1"/></pattern>
+  <radialGradient id="glow"><stop offset="0" stop-color="#7257D8" stop-opacity=".28"/><stop offset="1" stop-color="#7257D8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+<circle cx="1000" cy="170" r="270" fill="url(#glow)"/>
+<path d="M870 0L1200 0 1200 360 1040 360Z" fill="#101B2D" opacity=".5"/>
+<path d="M900 0L1200 300M980 0L1200 220M1060 0L1200 140" stroke="url(#accent)" stroke-opacity=".22" stroke-width="1.5"/>
+<rect x="70" y="62" width="8" height="236" rx="4" fill="url(#accent)"/>
+<text x="110" y="104" fill="#AAB7CF" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="5">DEVELOPER PORTFOLIO / 2026</text>
+<text x="105" y="194" fill="#F4F6FC" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="700" letter-spacing="-3">MANOJ MITTAL</text>
+<text x="110" y="239" fill="#C7D0E2" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="1">FRONTEND DEVELOPMENT  ·  DSA  ·  AI / ML</text>
+<path d="M110 276H510" stroke="url(#accent)" stroke-width="2"/>
+<text x="110" y="311" fill="#8F9DB5" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="2">BUILD WITH INTENT. LEARN BY SHIPPING.</text>
+<g transform="translate(930 100)" fill="none" stroke="url(#accent)" stroke-width="2">
+  <circle cx="95" cy="78" r="72" opacity=".35"/>
+  <circle cx="95" cy="78" r="48" opacity=".6"/>
+  <circle cx="95" cy="78" r="10" fill="#9B7BFF" stroke="none"/>
+  <path d="M95 6V150M23 78H167M44 27L146 129M146 27L44 129" opacity=".28"/>
+  <circle cx="95" cy="6" r="5" fill="#52D6D0" stroke="none"/>
+  <circle cx="167" cy="78" r="5" fill="#9B7BFF" stroke="none"/>
+</g>
+</svg>
