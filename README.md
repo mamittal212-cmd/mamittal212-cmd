@@ -4,107 +4,104 @@
 
 <br>
 
-<a href="https://github.com/mamittal212-cmd"><img src="https://img.shields.io/badge/GitHub-mamittal212--cmd-161B22?style=for-the-badge&logo=github" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/manoj-mittal-55579437a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
-<a href="https://leetcode.com/u/Manoj_Mittal/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+<a href="https://github.com/mamittal212-cmd"><img src="https://img.shields.io/badge/GITHUB-@mamittal212--cmd-101525?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/manoj-mittal-55579437a/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-101525?style=flat-square&logo=linkedin&logoColor=53DCD5" alt="LinkedIn"></a>
+<a href="https://leetcode.com/u/Manoj_Mittal/"><img src="https://img.shields.io/badge/LEETCODE-Profile-101525?style=flat-square&logo=leetcode&logoColor=F6B84A" alt="LeetCode"></a>
 
 <br><br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=9B7BFF&center=true&vCenter=true&width=650&lines=I+build+for+the+web.;I+solve+problems+with+C%2B%2B.;I+am+exploring+AI%2FML.;Always+learning.+Always+shipping.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2200&pause=700&color=55E3DC&center=true&vCenter=true&width=720&lines=Frontend+development+with+intent.;C%2B%2B+%7C+Data+Structures+%26+Algorithms.;Exploring+AI%2FML+through+hands-on+learning.;Curiosity+into+code.+Ideas+into+products.)](https://git.io/typing-svg)
 
 </div>
 
 ---
 
-## / 01 — The person behind the commits
+## 01 / About
 
-I'm a Computer Science undergraduate interested in the intersection of **thoughtful frontend engineering, problem-solving, and emerging technology**.
+I'm a Computer Science undergraduate interested in **frontend engineering, problem-solving, and emerging technology**.
 
-I enjoy taking an idea, breaking it into smaller problems, and turning it into something people can actually use. My current focus is building stronger React skills, sharpening DSA fundamentals in C++, and exploring AI/ML.
+I like turning ideas into practical interfaces, understanding the logic behind a solution, and improving a project one iteration at a time.
 
-- **Build:** responsive interfaces and practical web applications.
-- **Solve:** DSA patterns, currently focusing on binary search and core data structures.
-- **Explore:** machine learning fundamentals and Python-based experimentation.
-- **Value:** clarity, consistency, curiosity, and code that is easy to maintain.
+- **Building:** responsive web experiences with React.
+- **Practising:** Data Structures and Algorithms in C++.
+- **Exploring:** AI/ML fundamentals and Python-based experimentation.
+- **Learning:** clean architecture, thoughtful UX, and reliable software.
 
-## / 02 — Selected work
+## 02 / Selected projects
 
 <div align="center">
 
 <a href="https://github.com/mamittal212-cmd/women-safe-route">
-  <img src="./assets/projects/saferoute-poster.png" width="100%" alt="SafeRoute project preview">
+<img src="./assets/projects/saferoute-cinematic.svg" width="100%" alt="SafeRoute — safety-aware route planning">
 </a>
 
 </div>
 
 ### SafeRoute — Safety-aware route planning
 
-A route-planning project that looks beyond the shortest path by considering safety context when presenting route options.
+A route-planning experience that looks beyond the shortest path by considering safety context when presenting route options.
 
-| What it does | Technology |
-|---|---|
-| Interactive map and route visualization | React, Leaflet |
-| Route analysis and safety scoring | Node.js, Express |
-| Context-aware route information | JavaScript |
+**Focus areas:** interactive mapping · route comparison · safety scoring
 
-[**Explore SafeRoute ↗**](https://github.com/mamittal212-cmd/women-safe-route)
+<sub>React · Leaflet · Node.js · Express</sub>
+
+[Explore the repository ↗](https://github.com/mamittal212-cmd/women-safe-route)
+
+<br>
 
 <div align="center">
 
 <a href="https://github.com/mamittal212-cmd/Trackflix">
-  <img src="./assets/projects/trackflix-poster.png" width="100%" alt="TrackFlix project preview">
+<img src="./assets/projects/trackflix-cinematic.svg" width="100%" alt="TrackFlix — movie discovery and tracking">
 </a>
 
 </div>
 
-### TrackFlix — A home for your movie journey
+### TrackFlix — Discover. Track. Discuss.
 
 A movie discovery and tracking application built around finding titles, maintaining a watchlist, and sharing opinions.
 
-| What it does | Technology |
-|---|---|
-| Movie discovery with TMDB | React |
-| Authentication and REST APIs | Java, Spring Boot |
-| Persistent application data | MySQL |
-| Watchlists, reviews, discussions | Full-stack integration |
+**Focus areas:** movie discovery · watchlists · reviews and discussions
 
-[**Explore TrackFlix ↗**](https://github.com/mamittal212-cmd/Trackflix)
+<sub>React · Java · Spring Boot · MySQL · TMDB API</sub>
 
-## / 03 — Tools I work with
+[Explore the repository ↗](https://github.com/mamittal212-cmd/Trackflix)
+
+## 03 / Technology
 
 <div align="center">
 
 **LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=cpp,java,python,javascript" alt="C++, Java, Python, JavaScript">
+<img src="https://skillicons.dev/icons?i=cpp,java,python,javascript&theme=dark" alt="C++, Java, Python, JavaScript">
 
-**FRONTEND**
+**FRONTEND & UI**
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,bootstrap" alt="HTML, CSS, React, Vite, Bootstrap">
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,bootstrap&theme=dark" alt="HTML, CSS, React, Vite, Bootstrap">
 
-**DATA · TOOLS · WORKFLOW**
+**DATA & WORKFLOW**
 
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" alt="MySQL, Git, GitHub, VS Code">
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="MySQL, Git, GitHub, VS Code">
 
 </div>
 
-## / 04 — The problem-solving log
+## 04 / LeetCode — problem-solving dashboard
 
-I practice Data Structures and Algorithms with **C++**, focusing on understanding the pattern behind a problem instead of memorizing solutions.
-
-**Current areas:** Arrays · Strings · Binary Search · Recursion · Linked Lists · Stacks · Queues
+I practise DSA in C++, focusing on recognising patterns and understanding why a solution works — not just getting accepted.
 
 <div align="center">
 
 <a href="https://leetcode.com/u/Manoj_Mittal/">
-  <img src="https://leetcard.jacoblin.cool/Manoj_Mittal?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="95%" alt="LeetCode profile statistics and activity heatmap">
+<img src="https://leetcard.jacoblin.cool/Manoj_Mittal?theme=dark&font=JetBrains%20Mono&ext=contest" width="96%" alt="LeetCode statistics dashboard">
 </a>
 
-<a href="https://leetcode.com/u/Manoj_Mittal/">leetcode.com/u/Manoj_Mittal ↗</a>
+<a href="https://leetcode.com/u/Manoj_Mittal/">OPEN LEETCODE PROFILE ↗</a>
 
 </div>
 
-## / 05 — GitHub, in motion
+<sub>Current practice areas: Arrays · Strings · Binary Search · Recursion · Linked Lists · Stacks · Queues</sub>
+
+## 05 / GitHub activity
 
 <div align="center">
 
@@ -113,31 +110,31 @@ I practice Data Structures and Algorithms with **C++**, focusing on understandin
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mamittal212-cmd&bg_color=0d1117&color=c9d1d9&line=9b7bff&point=52d6d0&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mamittal212-cmd&bg_color=0b0e19&color=c7cde0&line=9b6cff&point=45e8dd&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph">
 
 </div>
 
-## / 06 — What I'm working towards
+## 06 / Current direction
 
-| Focus | Direction |
+| Focus | What I'm improving |
 |---|---|
-| Frontend engineering | Stronger React skills and polished user experiences |
-| Problem solving | More confident DSA pattern recognition |
-| AI / ML | Solid fundamentals through hands-on experiments |
-| Software engineering | Better architecture, readable code, and reliable projects |
+| Frontend engineering | React, responsive UI, and better user experiences |
+| Problem solving | DSA fundamentals and consistent practice |
+| AI / ML | Core concepts through practical experiments |
+| Software craft | Maintainable code, architecture, and project quality |
 
 ---
 
 <div align="center">
 
-### HAVE AN INTERESTING PROBLEM? LET'S BUILD.
+### LET'S BUILD SOMETHING MEANINGFUL.
 
 Open to collaborating on practical projects, exchanging ideas, and learning alongside other developers.
 
-<a href="https://www.linkedin.com/in/manoj-mittal-55579437a/"><img src="https://img.shields.io/badge/LET'S_CONNECT-9B7BFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's connect"></a>
+<a href="https://www.linkedin.com/in/manoj-mittal-55579437a/"><img src="https://img.shields.io/badge/CONNECT-9B6CFF?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
 
 <br><br>
 
-<sub>Designed with intent · Built one commit at a time</sub>
+<sub>DESIGNED WITH INTENT · BUILT ONE COMMIT AT A TIME</sub>
 
 </div>
